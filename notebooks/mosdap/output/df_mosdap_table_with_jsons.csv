@@ -1,0 +1,13 @@
+Hubmap Id,Hubmap Uuid,Sample ID,System,origin_samples_unique_mapped_organs,Unnamed: 5,Assay Type,Sample Type,MOSDAP Sample Id,RUI JSON filename (upload here),organ_id,donor_id
+HBM396.CBBD.623,a9f73b23860ea6d60137e0368c5ac154,H002-HRT-LA-1,Cardiac,heart (left atrium),"MALDI-MS Lipid, MPLEx, Multiome",2,snap frozen (fresh tissue),H002-HRT-LA-1,HBM749.HTGT.636,HBM876.MQWP.572,HBM327.DHBN.233
+HBM457.HZND.755,9fe92aeeeaf7e3ea335b4a3990101227,H002-HRT-LA-9,Cardiac,heart (left atrium),"Xenium, MxIF",6,FFPE,H002-HRT-LA-9,HBM749.HTGT.636,HBM876.MQWP.572,HBM327.DHBN.233
+HBM433.JMSC.732,5893fbdd6b4a80c5ec91abf645aa4fab,H002-HRT-LA6,Cardiac,heart (left atrium),Multiome,1,snap frozen (fresh tissue),H002-HRT-LA6,HBM749.HTGT.636,HBM876.MQWP.572,HBM327.DHBN.233
+HBM458.BZTF.668,2bf83d95b33b50da9dfade82cd068826,H002-HRT-LV-1,Cardiac,heart (left ventricle),"MALDI-MS Lipid, MPLEx, Multiome",2,snap frozen (fresh tissue),H002-HRT-LV-1,HBM787.KSLV.269,HBM876.MQWP.572,HBM327.DHBN.233
+HBM577.CXJX.795,1674495eae3aa51d176f3d78c80ce469,H002-HRT-LV-9,Cardiac,heart (left ventricle),"Xenium, MxIF",6,FFPE,H002-HRT-LV-9,HBM787.KSLV.269,HBM876.MQWP.572,HBM327.DHBN.233
+HBM552.MMWH.524,18434c29bed955064cf9236d8dc7da8d,H002-HRT-LV6,Cardiac,heart (left ventricle),Multiome,1,snap frozen (fresh tissue),H002-HRT-LV6,HBM787.KSLV.269,HBM876.MQWP.572,HBM327.DHBN.233
+HBM682.JKBF.797,d25722fd3322d0b3047fcbd50cd57a3a,H002-HRT-RA-1,Cardiac,heart (right atrium),"MALDI-MS Lipid, MPLEx, Multiome",2,snap frozen (fresh tissue),H002-HRT-RA-1,HBM335.DFSX.429,HBM876.MQWP.572,HBM327.DHBN.233
+HBM323.HRRS.886,6126d858feaf9f68327d6da9a0d7d6d2,H002-HRT-RA-9,Cardiac,heart (right atrium),"Xenium, MxIF",6,FFPE,H002-HRT-RA-9,HBM335.DFSX.429,HBM876.MQWP.572,HBM327.DHBN.233
+HBM698.DQNZ.955,db3460254cd0d1590b06e5616007820e,H002-HRT-RA6,Cardiac,heart (right atrium),Multiome,1,snap frozen (fresh tissue),H002-HRT-RA6,HBM335.DFSX.429,HBM876.MQWP.572,HBM327.DHBN.233
+HBM862.XLZL.733,7a32e2667921aee3b9c83943020893b4,H002-HRT-RV-1,Cardiac,heart (right ventricle),"MALDI-MS Lipid, MPLEx, Multiome",2,snap frozen (fresh tissue),H002-HRT-RV-1,HBM653.BDKC.386,HBM876.MQWP.572,HBM327.DHBN.233
+HBM747.WZWW.529,b4928e1fb64391cdb866aff39b604e53,H002-HRT-RV-9,Cardiac,heart (right ventricle),"Xenium, MxIF",6,FFPE,H002-HRT-RV-9,HBM653.BDKC.386,HBM876.MQWP.572,HBM327.DHBN.233
+HBM466.ZQGR.879,447fedd863343f530bc2d897d2a5469b,H002-HRT-RV6,Cardiac,heart (right ventricle),Multiome,1,snap frozen (fresh tissue),H002-HRT-RV6,HBM653.BDKC.386,HBM876.MQWP.572,HBM327.DHBN.233

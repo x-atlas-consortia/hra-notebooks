@@ -1,0 +1,38 @@
+{
+  "@context": "https://hubmapconsortium.github.io/ccf-ontology/ccf-context.jsonld",
+  "@id": "http://purl.org/ccf/1.5/b291e387-22fc-4613-9b73-0613832de593",
+  "@type": "SpatialEntity",
+  "ccf_annotations": [
+    "http://purl.obolibrary.org/obo/UBERON_0002078"
+  ],
+  "creation_date": "2025-08-19",
+  "creator": "Kyung Ahn",
+  "creator_first_name": "Kyung",
+  "creator_last_name": "Ahn",
+  "dimension_units": "millimeter",
+  "placement": {
+    "@context": "https://hubmapconsortium.github.io/ccf-ontology/ccf-context.jsonld",
+    "@id": "http://purl.org/ccf/1.5/b291e387-22fc-4613-9b73-0613832de593_placement",
+    "@type": "SpatialPlacement",
+    "placement_date": "2025-08-19",
+    "rotation_order": "XYZ",
+    "rotation_units": "degree",
+    "scaling_units": "ratio",
+    "target": "https://purl.humanatlas.io/ref-organ/heart-female/v1.3#primary",
+    "translation_units": "millimeter",
+    "x_rotation": 101,
+    "x_scaling": 1,
+    "x_translation": 22,
+    "y_rotation": 156,
+    "y_scaling": 1,
+    "y_translation": 44,
+    "z_rotation": 97,
+    "z_scaling": 1,
+    "z_translation": 82
+  },
+  "slice_count": 3,
+  "slice_thickness": 5,
+  "x_dimension": 7,
+  "y_dimension": 10,
+  "z_dimension": 5
+}
